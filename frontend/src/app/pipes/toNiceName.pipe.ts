@@ -11,7 +11,7 @@ export class ToNiceNamePipe implements PipeTransform {
     { original: 'Insurances', nice: 'Insurances' },
     { original: 'IT', nice: 'IT' },
     { original: 'Gov_Federal', nice: 'Federal government' },
-    { original: 'Gov_Companies', nice: 'Governmental companies' },
+    { original: 'Gov_Companies', nice: 'Public enterprises and institutions' },
     { original: 'Gov_Cities', nice: 'Cities' },
     { original: 'Gov_Cantons', nice: 'Cantons' },
     { original: 'Communities', nice: 'Communities' },
